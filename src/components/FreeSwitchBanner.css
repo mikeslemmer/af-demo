@@ -1,0 +1,35 @@
+.free-switch-banner {
+  max-width: 1280px;
+  margin: 0 auto 24px;
+  padding: 0 24px;
+}
+
+.free-switch-content {
+  background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+  border: 1px solid #bfdbfe;
+  border-radius: var(--radius);
+  padding: 20px 24px;
+}
+
+.free-switch-label {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 4px;
+}
+
+.free-switch-title {
+  margin: 0 0 4px;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.free-switch-text {
+  margin: 0;
+  font-size: 14px;
+  color: var(--color-text-secondary);
+}
